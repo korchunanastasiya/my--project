@@ -1,4 +1,4 @@
 # Мой первый проект 
 ## Проект 
 Этот репозиторий является каркасом для будущего веб-приложения. 
-## Ссылки- [Публичная страница на GitHub Pages](https://korchunanastasiya.github.io/my-project/)
+## Ссылки- [Публичная страница на GitHub Pages](https://korchunanastasiya.github.io/my--project/)
